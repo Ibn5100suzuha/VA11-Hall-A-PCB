@@ -1,12 +1,14 @@
-# VA-11 Hall-A · After Hours
+# VA-11 Hall-A · After Hours  /  A02
 
 一张双面的酒吧通行证。正面是吧台边的 Jill，背面是她调好的 Moonblast 和下班后的小公寓。黑色阻焊留出夜色，白色丝印画出人物与陈设，金色来自铜面开窗后的沉金。
 
+**A02**　Gaby 的头发和围巾保留大面积沉金，袖口用白色丝印勾边，仅纽扣沉金。袖口下缘藏在吧台后。把右侧的小终端转过来看，左边是配方窗，右边是五种原料与摇酒壶。
+
 ![Jill 与 Moonblast 的双面 Gerber 回渲](images/after-hours.png)
 
-[下载嘉立创 EDA 专业版工程](hardware/VA11-After-Hours.epro2?raw=true) · [下载 Gerber ZIP](hardware/VA11-After-Hours-Gerber.zip?raw=true) · [查看高清图](images/after-hours.png)
+[下载嘉立创 EDA 专业版工程](hardware/VA11-After-Hours.epro2?raw=true) · [下载 Gerber ZIP](hardware/VA11-After-Hours-Gerber.zip?raw=true) · [正面高清图](images/front.png) · [背面高清图](images/back.png)
 
-**当前版本已做离线几何检查，尚未实物打样。** 图中为 Gerber 回渲，金属反光和油墨颜色仅供参考。纯装饰板，无需焊接和供电。
+**当前版本已做离线几何检查，尚未在嘉立创 EDA 客户端运行 DRC 或实物打样。** 图中为 Gerber 回渲，金属反光和油墨颜色仅供参考。纯装饰板，无需焊接和供电。
 
 ## 下班以后
 
@@ -35,7 +37,7 @@
 
 | 测量项 | 正面 | 背面 |
 | --- | --- | --- |
-| 丝印到开窗的最小距离 | 0.2107 | 0.2078 |
+| 丝印到开窗的最小距离 | 0.2098 | 0.2078 |
 | 图案到板边或孔槽的最小距离 | 0.4161 | 0.4161 |
 
 平板与周围图形的最小间距为 0.224 mm。图形通过了 0.20 mm 的离线宽度和间隔筛查。文件完整性可对照 [SHA256SUMS](SHA256SUMS)。
